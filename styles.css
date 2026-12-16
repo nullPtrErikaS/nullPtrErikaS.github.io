@@ -8,7 +8,7 @@
   --mist: #eef1f4;
   --rule: #d3d9df;
   --paper: #ffffff;
-  --night: #191d25;
+  --night: #22304a;
   --blue: #2f63d6;
   --font: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
   color-scheme: light;
@@ -58,9 +58,10 @@ main p a, .more a {
 main p a:hover, .more a:hover { background-size: 100% 3px, 100% 1px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-.topbar { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--rule); }
+.topbar { position: sticky; top: 0; z-index: 5; background: var(--night); }
 .nav { display: flex; flex-wrap: wrap; gap: 0 1.75rem; padding-block: 0.5rem; }
-.nav a { color: var(--ink); font-weight: 600; padding-block: 0.4rem; }
+.nav a { color: #f2f4f7; font-weight: 600; padding-block: 0.4rem; }
+.topbar :focus-visible { outline-color: #fff; }
 
 /* Hero: the name runs the full width and the photo stands in the gap between
    the two words. Everything in .marquee is sized in em, so it scales as one piece. */
@@ -138,11 +139,11 @@ h1 { font-size: inherit; font-weight: 800; white-space: nowrap; }
 .explorer a { color: #ffb48a; }
 .explorer :focus-visible { outline-color: #fff; }
 .plots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.75rem; }
-.plot { margin: 0; position: relative; background: #232934; }
+.plot { margin: 0; position: relative; background: #192438; }
 .plot canvas { display: block; width: 100%; aspect-ratio: 1; cursor: crosshair; touch-action: none; }
 .plot figcaption { position: absolute; left: 0.75rem; top: 0.5rem; font-weight: 600; pointer-events: none; }
 .topics { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
-.topics .chip { border-color: #64707e; }
+.topics .chip { border-color: #71809a; }
 .topics .chip:hover { border-color: #fff; }
 .topics .chip[aria-pressed="true"] { background: var(--orange); border-color: var(--orange); color: var(--ink); }
 .picked { margin-top: 1rem; font-variant-numeric: tabular-nums; min-height: 1.6em; }

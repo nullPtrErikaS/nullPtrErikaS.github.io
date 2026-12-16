@@ -26,7 +26,7 @@
       g.setTransform(dpr, 0, 0, dpr, 0, 0);
       g.clearRect(0, 0, w, h);
       for (const on of [false, true]) {
-        g.fillStyle = on ? ORANGE : '#64707e';
+        g.fillStyle = on ? ORANGE : '#71809a';
         for (const i of every) if (picked.has(i) === on) {
           const [x, y] = pos(cv, i, p);
           g.beginPath(); g.arc(x, y, on ? 3 : 1.7, 0, 7); g.fill();
