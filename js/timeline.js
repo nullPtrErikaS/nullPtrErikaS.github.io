@@ -9,9 +9,9 @@
       ['AbbVie', 12, 15, 1], ['Snap', 16, 18, 1], ['AbbVie', 24, 27, 1]]],
     ['Research', 'research', [
       ['Early Research Scholars', 3, 12, 0], ['Hanna: robot learning', 16, 43, 0],
-      ['Digital twin', 9, 12, 1], ['Gleicher: text exploration', 28, 36, 1], ['Paulun Lab', 40, 43, 1]]],
+      ['Digital twin', 9, 12, 1], ['Gleicher: text exploration', 28, 36, 1], ['Paulun Lab', 41, 43, 1]]],
     ['Community', 'clubs', [
-      ['Women in CS', 0, 12, 0], ['MadHacks organizer', 23, 30, 0], ['LOGICA', 2, 12, 1], ['Flourish', 0, 4, 2], ['SparkHacks organizer', 4, 9, 2]]],
+      ['Women in CS', 0, 12, 0], ['MadHacks organizer', 23, 42, 0], ['LOGICA', 2, 12, 1], ['Flourish', 0, 4, 2], ['SparkHacks organizer', 4, 9, 2]]],
   ];
   const chart = document.getElementById('chart');
   const pct = m => `${m / M * 100}%`;
