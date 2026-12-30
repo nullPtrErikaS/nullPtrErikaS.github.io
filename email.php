@@ -6,7 +6,7 @@
 
 // Configuration
 $config = [
-    'recipient_email' => 'ebasy22@gmail.com',
+    'recipient_email' => 'nullptrerikas@gmail.com',
     'from_email' => 'noreply@erikasy.com', // Update with your domain
     'from_name' => 'Erika Sy Portfolio',
     'max_message_length' => 5000,
